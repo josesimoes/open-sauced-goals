@@ -19,19 +19,19 @@
   },
   {
     "full_name": "stlink-org/stlink",
-    "stargazers_count": 5255,
-    "open_issues_count": 9,
-    "forks_count": 1332
+    "stargazers_count": 5259,
+    "open_issues_count": 10,
+    "forks_count": 1333
   },
   {
     "full_name": "chibios-upstream/chibios",
     "stargazers_count": 20,
-    "open_issues_count": 27,
+    "open_issues_count": 18,
     "forks_count": 21
   },
   {
     "full_name": "markrussinovich/Polypost",
-    "stargazers_count": 242,
+    "stargazers_count": 243,
     "open_issues_count": 11,
     "forks_count": 50
   },
@@ -81,7 +81,7 @@
     "full_name": "microsoft/VSDebugAdapterHost",
     "stargazers_count": 87,
     "open_issues_count": 8,
-    "forks_count": 22
+    "forks_count": 23
   },
   {
     "full_name": "openiolink/io-link-shield",
@@ -121,9 +121,9 @@
   },
   {
     "full_name": "littlefs-project/littlefs",
-    "stargazers_count": 7036,
+    "stargazers_count": 7038,
     "open_issues_count": 652,
-    "forks_count": 1063
+    "forks_count": 1062
   },
   {
     "full_name": "JustinGrote/MicrosoftMvp",
@@ -151,27 +151,27 @@
   },
   {
     "full_name": "open62541/open62541",
-    "stargazers_count": 3287,
-    "open_issues_count": 550,
+    "stargazers_count": 3291,
+    "open_issues_count": 567,
     "forks_count": 1491
   },
   {
     "full_name": "OPCFoundation/UA-.NETStandard",
-    "stargazers_count": 2446,
-    "open_issues_count": 26,
+    "stargazers_count": 2447,
+    "open_issues_count": 38,
     "forks_count": 1063
   },
   {
     "full_name": "dotnet-outdated/dotnet-outdated",
-    "stargazers_count": 1698,
-    "open_issues_count": 116,
+    "stargazers_count": 1697,
+    "open_issues_count": 117,
     "forks_count": 174
   },
   {
     "full_name": "microsoft/generative-ai-for-beginners",
-    "stargazers_count": 124348,
-    "open_issues_count": 8,
-    "forks_count": 67071
+    "stargazers_count": 124627,
+    "open_issues_count": 9,
+    "forks_count": 67301
   },
   {
     "full_name": "sebdehne/DehneEVSE-Firmware",
