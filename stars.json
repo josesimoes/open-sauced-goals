@@ -19,19 +19,19 @@
   },
   {
     "full_name": "stlink-org/stlink",
-    "stargazers_count": 5259,
+    "stargazers_count": 5261,
     "open_issues_count": 10,
-    "forks_count": 1333
+    "forks_count": 1337
   },
   {
     "full_name": "chibios-upstream/chibios",
     "stargazers_count": 20,
-    "open_issues_count": 18,
-    "forks_count": 21
+    "open_issues_count": 20,
+    "forks_count": 22
   },
   {
     "full_name": "markrussinovich/Polypost",
-    "stargazers_count": 243,
+    "stargazers_count": 244,
     "open_issues_count": 11,
     "forks_count": 50
   },
@@ -68,13 +68,13 @@
   {
     "full_name": "nanoframework/nanoFramework.MessagePack",
     "stargazers_count": 3,
-    "open_issues_count": 4,
+    "open_issues_count": 7,
     "forks_count": 2
   },
   {
     "full_name": "Azure/iot-operations-sdks",
     "stargazers_count": 19,
-    "open_issues_count": 15,
+    "open_issues_count": 14,
     "forks_count": 28
   },
   {
@@ -121,9 +121,9 @@
   },
   {
     "full_name": "littlefs-project/littlefs",
-    "stargazers_count": 7038,
-    "open_issues_count": 652,
-    "forks_count": 1062
+    "stargazers_count": 7041,
+    "open_issues_count": 654,
+    "forks_count": 1066
   },
   {
     "full_name": "JustinGrote/MicrosoftMvp",
@@ -151,27 +151,27 @@
   },
   {
     "full_name": "open62541/open62541",
-    "stargazers_count": 3291,
+    "stargazers_count": 3296,
     "open_issues_count": 567,
     "forks_count": 1491
   },
   {
     "full_name": "OPCFoundation/UA-.NETStandard",
-    "stargazers_count": 2447,
+    "stargazers_count": 2448,
     "open_issues_count": 38,
-    "forks_count": 1063
+    "forks_count": 1062
   },
   {
     "full_name": "dotnet-outdated/dotnet-outdated",
-    "stargazers_count": 1697,
-    "open_issues_count": 117,
-    "forks_count": 174
+    "stargazers_count": 1698,
+    "open_issues_count": 116,
+    "forks_count": 175
   },
   {
     "full_name": "microsoft/generative-ai-for-beginners",
-    "stargazers_count": 124627,
-    "open_issues_count": 9,
-    "forks_count": 67301
+    "stargazers_count": 124798,
+    "open_issues_count": 11,
+    "forks_count": 67437
   },
   {
     "full_name": "sebdehne/DehneEVSE-Firmware",
