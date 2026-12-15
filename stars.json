@@ -13,7 +13,7 @@
   },
   {
     "full_name": "mikepenz/release-changelog-builder-action",
-    "stargazers_count": 871,
+    "stargazers_count": 872,
     "open_issues_count": 2,
     "forks_count": 115
   },
@@ -26,13 +26,13 @@
   {
     "full_name": "stlink-org/stlink",
     "stargazers_count": 5270,
-    "open_issues_count": 5,
+    "open_issues_count": 2,
     "forks_count": 1337
   },
   {
     "full_name": "chibios-upstream/chibios",
-    "stargazers_count": 21,
-    "open_issues_count": 35,
+    "stargazers_count": 20,
+    "open_issues_count": 27,
     "forks_count": 22
   },
   {
@@ -80,7 +80,7 @@
   {
     "full_name": "Azure/iot-operations-sdks",
     "stargazers_count": 19,
-    "open_issues_count": 16,
+    "open_issues_count": 17,
     "forks_count": 28
   },
   {
@@ -109,7 +109,7 @@
   },
   {
     "full_name": "volvo-cars/developer-portal-api-samples",
-    "stargazers_count": 82,
+    "stargazers_count": 83,
     "open_issues_count": 17,
     "forks_count": 14
   },
@@ -127,9 +127,9 @@
   },
   {
     "full_name": "littlefs-project/littlefs",
-    "stargazers_count": 7046,
-    "open_issues_count": 655,
-    "forks_count": 1070
+    "stargazers_count": 7048,
+    "open_issues_count": 661,
+    "forks_count": 1073
   },
   {
     "full_name": "JustinGrote/MicrosoftMvp",
@@ -157,26 +157,26 @@
   },
   {
     "full_name": "open62541/open62541",
-    "stargazers_count": 3304,
-    "open_issues_count": 563,
-    "forks_count": 1493
+    "stargazers_count": 3307,
+    "open_issues_count": 570,
+    "forks_count": 1495
   },
   {
     "full_name": "OPCFoundation/UA-.NETStandard",
-    "stargazers_count": 2454,
-    "open_issues_count": 35,
-    "forks_count": 1061
+    "stargazers_count": 2455,
+    "open_issues_count": 27,
+    "forks_count": 1060
   },
   {
     "full_name": "dotnet-outdated/dotnet-outdated",
-    "stargazers_count": 1701,
+    "stargazers_count": 1700,
     "open_issues_count": 118,
     "forks_count": 175
   },
   {
     "full_name": "microsoft/generative-ai-for-beginners",
-    "stargazers_count": 125186,
-    "open_issues_count": 10,
-    "forks_count": 67695
+    "stargazers_count": 125419,
+    "open_issues_count": 4,
+    "forks_count": 67803
   }
 ]
